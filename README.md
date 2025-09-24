@@ -45,6 +45,7 @@ Planned models:
 
 ## 📂 Project Structure
 
+```
   VoIP-Quality-Predictor/
   │── data/ # Sample/synthetic datasets
   │── notebooks/ # Jupyter notebooks for experiments

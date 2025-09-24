@@ -45,14 +45,14 @@ Planned models:
 
 ## 📂 Project Structure
 
-VoIP-Quality-Predictor/
-│── data/ # Sample/synthetic datasets
-│── notebooks/ # Jupyter notebooks for experiments
-│── src/ # Source code
-│ ├── preprocess.py # Data preprocessing scripts
-│ ├── model.py # ML models
-│ ├── evaluate.py # Evaluation metrics
-│ └── utils.py # Utility functions
-│── tests/ # Unit tests
-│── requirements.txt # Python dependencies
-│── README.md # Project documentation
+  VoIP-Quality-Predictor/
+  │── data/ # Sample/synthetic datasets
+  │── notebooks/ # Jupyter notebooks for experiments
+  │── src/ # Source code
+  │ ├── preprocess.py # Data preprocessing scripts
+  │ ├── model.py # ML models
+  │ ├── evaluate.py # Evaluation metrics
+  │ └── utils.py # Utility functions
+  │── tests/ # Unit tests  
+  │── requirements.txt # Python dependencies
+  │── README.md # Project documentation
